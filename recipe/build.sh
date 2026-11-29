@@ -11,7 +11,7 @@ AUTODIFF_SOURCE=()
 if [ -d "$SRC_DIR/autodiff-src" ]; then
     AUTODIFF_SOURCE=(-DFETCHCONTENT_SOURCE_DIR_AUTODIFF="$SRC_DIR/autodiff-src" -DFETCHCONTENT_FULLY_DISCONNECTED=ON)
 fi
-echo "autodiff source: ${AUTODIFF_SOURCE[*]:-the autodiff package}"
+echo "autodiff source: ${AUTODIFF_SOURCE[*]+${AUTODIFF_SOURCE[*]}}"
 
 # Configure step
 cmake \
@@ -20,7 +20,7 @@ cmake \
       -DCMAKE_BUILD_TYPE=Release \
       -DCMAKE_INSTALL_PREFIX="$PREFIX" \
       -DCMAKE_INSTALL_LIBDIR=$PREFIX/lib \
-      "${AUTODIFF_SOURCE[@]}" \
+      ${AUTODIFF_SOURCE[@]+"${AUTODIFF_SOURCE[@]}"} \
       ..
 # Build step
 make -j${CPU_COUNT}
