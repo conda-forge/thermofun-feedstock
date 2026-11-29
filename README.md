@@ -5,13 +5,13 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/thermofun-feeds
 
 Home: https://thermohub.org/thermofun/thermofun/
 
-Package license: LGPL-3.0-only
+Package license: LGPL-3.0-or-later
 
 Summary: Standalone library for calculating temperature and pressure corrections of thermodynamic data for substances and reactions.
 
-Development: https://github.com/thermomod/thermofun
+Development: https://github.com/thermohub/thermofun
 
-Documentation: https://thermohub.org/thermofun/thermofun/
+Documentation: https://thermohub.github.io/thermofun/
 
 Current build status
 ====================
