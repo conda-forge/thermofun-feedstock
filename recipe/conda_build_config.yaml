@@ -1,0 +1,4 @@
+# ThermoFun writes numbers with std::to_chars, which the libc++ of macOS has from 13.3 on
+# (https://conda-forge.org/docs/maintainer/knowledge_base#newer-c-features-with-old-sdk)
+c_stdlib_version:  # [osx]
+  - "13.3"         # [osx]
