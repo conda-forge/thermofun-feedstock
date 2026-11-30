@@ -1,4 +1,4 @@
-{% set version = "0.7.3" %}
+{% set version = "2.0.0" %}
 
 # autodiff has no conda package for python 3.15, linux-aarch64 or linux-ppc64le.
 # When it gets one, remove that case from the line below.
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/thermomod/thermofun/archive/v{{ version }}.tar.gz
-  sha256: bfee4156c15e586681cdb5b6f9699e0ed4c2a8ecad7420bab3ee894b16457b87
+  sha256: 90158057d73eb2cfec4b1e5694b681d42defe2a261d9b71d7e91f7e80437ce12
 
   #git_url: https://dmiron@bitbucket.org/gems4/thermofun.git
   #git_rev: test-17
