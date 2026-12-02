@@ -1,4 +1,4 @@
-{% set version = "2.0.0" %}
+{% set version = "2.1.0" %}
 
 # ThermoFun always needs autodiff (header-only). autodiff has no conda package for python 3.15, linux-aarch64 or
 # linux-ppc64le: there its source comes as a second source and is built and installed with ThermoFun (the installed
@@ -14,7 +14,7 @@ package:
 
 source:
   - url: https://github.com/thermohub/thermofun/archive/v{{ version }}.tar.gz
-    sha256: 90158057d73eb2cfec4b1e5694b681d42defe2a261d9b71d7e91f7e80437ce12
+    sha256: c028fd9d1e850bcbcb71c416561d7e2cccf8fa72155f59a645e95fd592165a70
   {% if not has_autodiff %}
   - url: https://github.com/autodiff/autodiff/archive/{{ autodiff_commit }}.tar.gz
     sha256: e9430333f3ef2bf02f16d978e09a3e71c634690996fcfe81c0b7aa13cd20a4f4
